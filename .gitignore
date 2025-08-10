@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+results/latest_scores.json
+.pytest_cache/
+
+# personal build/planning notes, not meant to ship with the repo
+tmp/
