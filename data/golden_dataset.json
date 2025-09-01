@@ -1,0 +1,17 @@
+[
+  {"id": 1, "question": "What is a flaky test?", "source_doc": "flaky-tests", "expected_contains": "passing and failing", "is_answerable": true},
+  {"id": 2, "question": "What are common causes of test flakiness?", "source_doc": "flaky-tests", "expected_contains": "race conditions", "is_answerable": true},
+  {"id": 3, "question": "How do you fix a flaky test?", "source_doc": "flaky-tests", "expected_contains": "isolate test state", "is_answerable": true},
+  {"id": 4, "question": "Should a quarantined test stay quarantined forever?", "source_doc": "flaky-tests", "expected_contains": "ignored forever", "is_answerable": true},
+  {"id": 5, "question": "What is the test pyramid?", "source_doc": "test-pyramid", "expected_contains": "unit tests", "is_answerable": true},
+  {"id": 6, "question": "What is the ice cream cone anti-pattern?", "source_doc": "test-pyramid", "expected_contains": "brittle suites", "is_answerable": true},
+  {"id": 7, "question": "What is the stated goal of testing?", "source_doc": "test-pyramid", "expected_contains": "user's perspective", "is_answerable": true},
+  {"id": 8, "question": "What is regression testing?", "source_doc": "regression-testing", "expected_contains": "previously working functionality", "is_answerable": true},
+  {"id": 9, "question": "What is a regression suite usually built from?", "source_doc": "regression-testing", "expected_contains": "tests written for past bugs", "is_answerable": true},
+  {"id": 10, "question": "How does LLM output regression testing relate to regression testing?", "source_doc": "regression-testing", "expected_contains": "known-good baseline", "is_answerable": true},
+  {"id": 11, "question": "What makes good test data?", "source_doc": "test-data-management", "expected_contains": "realistic, isolated", "is_answerable": true},
+  {"id": 12, "question": "Why generate synthetic test data?", "source_doc": "test-data-management", "expected_contains": "generate synthetic data programmatically", "is_answerable": true},
+  {"id": 13, "question": "What is the capital of France?", "source_doc": "flaky-tests", "expected_contains": null, "is_answerable": false},
+  {"id": 14, "question": "What testing certification does the team recommend for new hires?", "source_doc": "test-pyramid", "expected_contains": null, "is_answerable": false},
+  {"id": 15, "question": "What is the weather forecast for tomorrow?", "source_doc": "regression-testing", "expected_contains": null, "is_answerable": false}
+]
